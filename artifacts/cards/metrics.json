@@ -1,39 +1,39 @@
 {
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-30",
   "metrics": {
     "accuracy": 0.603638726445744,
     "auc": 0.6428298744252514,
     "brier": 0.23517069095363852,
-    "log_loss": 0.6627382859575268,
+    "log_loss": 0.6627382859575269,
     "n": 1539,
     "train_n": 4813
   },
   "rating_shift": {
     "ATT": {
-      "mean_abs_change": 0.321,
-      "share_moved_over_10": 0.0004
+      "mean_abs_change": 0.0406,
+      "share_moved_over_10": 0.0
     },
     "DEF": {
-      "mean_abs_change": 0.3566,
-      "share_moved_over_10": 0.0007
+      "mean_abs_change": 0.056,
+      "share_moved_over_10": 0.0
     },
     "PSY": {
-      "mean_abs_change": 0.4101,
-      "share_moved_over_10": 0.0004
+      "mean_abs_change": 0.0575,
+      "share_moved_over_10": 0.0
     },
     "STA": {
-      "mean_abs_change": 0.3979,
-      "share_moved_over_10": 0.0007
+      "mean_abs_change": 0.0162,
+      "share_moved_over_10": 0.0
     },
     "SUB": {
-      "mean_abs_change": 0.2642,
-      "share_moved_over_10": 0.0004
+      "mean_abs_change": 0.06,
+      "share_moved_over_10": 0.0
     },
     "WRE": {
-      "mean_abs_change": 0.431,
+      "mean_abs_change": 0.047,
       "share_moved_over_10": 0.0
     }
   },
   "train_cutoff": "2023-12-31",
-  "version_id": "v2026-11-23"
+  "version_id": "v2026-11-30"
 }
