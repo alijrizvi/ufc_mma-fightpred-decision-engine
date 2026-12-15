@@ -1,39 +1,39 @@
 {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-15",
   "metrics": {
-    "accuracy": 0.603638726445744,
-    "auc": 0.6428298744252514,
-    "brier": 0.23517069095363852,
-    "log_loss": 0.6627382859575268,
-    "n": 1539,
+    "accuracy": 0.6031948881789138,
+    "auc": 0.6408831294437474,
+    "brier": 0.23549537817609717,
+    "log_loss": 0.6634199887877793,
+    "n": 1565,
     "train_n": 4813
   },
   "rating_shift": {
     "ATT": {
-      "mean_abs_change": 0.0,
-      "share_moved_over_10": 0.0
+      "mean_abs_change": 0.2004,
+      "share_moved_over_10": 0.0004
     },
     "DEF": {
-      "mean_abs_change": 0.0004,
-      "share_moved_over_10": 0.0
+      "mean_abs_change": 0.2826,
+      "share_moved_over_10": 0.0011
     },
     "PSY": {
-      "mean_abs_change": 0.0011,
-      "share_moved_over_10": 0.0
+      "mean_abs_change": 0.2901,
+      "share_moved_over_10": 0.0007
     },
     "STA": {
-      "mean_abs_change": 0.0004,
-      "share_moved_over_10": 0.0
+      "mean_abs_change": 0.2373,
+      "share_moved_over_10": 0.0014
     },
     "SUB": {
-      "mean_abs_change": 0.0022,
-      "share_moved_over_10": 0.0
+      "mean_abs_change": 0.3659,
+      "share_moved_over_10": 0.0007
     },
     "WRE": {
-      "mean_abs_change": 0.0007,
-      "share_moved_over_10": 0.0
+      "mean_abs_change": 0.3465,
+      "share_moved_over_10": 0.0004
     }
   },
   "train_cutoff": "2023-12-31",
-  "version_id": "v2026-12-07"
+  "version_id": "v2026-12-15"
 }
